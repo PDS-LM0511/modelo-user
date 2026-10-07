@@ -1,0 +1,130 @@
+{
+	"info": {
+		"name": "Laravel Users API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Get Users (Pagination)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/users",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users"]
+				}
+			}
+		},
+		{
+			"name": "2. Create User",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Usuario Tres\",\n    \"username\": \"usuario3\",\n    \"email\": \"tres@test.com\",\n    \"password\": \"password123\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/create",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "create"]
+				}
+			}
+		},
+		{
+			"name": "3. Login",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"uno@test.com\",\n    \"password\": \"password123\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/login",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "login"]
+				}
+			}
+		},
+		{
+			"name": "4. Update Username",
+			"request": {
+				"method": "PUT",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"uno@test.com\",\n    \"password\": \"password123\",\n    \"new_username\": \"usuario_uno_editado\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/update_username",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "update_username"]
+				}
+			}
+		},
+		{
+			"name": "5. Update Email",
+			"request": {
+				"method": "PUT",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"uno@test.com\",\n    \"password\": \"password123\",\n    \"new_email\": \"uno_nuevo@test.com\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/update_email",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "update_email"]
+				}
+			}
+		},
+		{
+			"name": "6. Update Password",
+			"request": {
+				"method": "PUT",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"uno_nuevo@test.com\",\n    \"password\": \"password123\",\n    \"new_password\": \"nueva_password\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/update_password",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "update_password"]
+				}
+			}
+		},
+		{
+			"name": "7. Delete User",
+			"request": {
+				"method": "DELETE",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"uno_nuevo@test.com\",\n    \"password\": \"nueva_password\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/delete",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8000",
+					"path": ["api", "users", "delete"]
+				}
+			}
+		}
+	]
+}
